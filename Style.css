@@ -1,0 +1,40 @@
+body {
+    margin: ;
+    background-color: black;
+    color: white;
+    text-align: justify;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    position: sticky;
+}
+.icons {
+    display: flex;
+    gap: 15px;
+}
+.content {
+    display: flex;
+}
+.content-right {
+    flex-direction: column;
+    display: flex;
+    gap: 50px;
+}
+.content-left {
+    display: flex;
+}
+fieldset {
+    border: none;
+
+}
+.short {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+video{
+    border-radius: 30px;
+}
